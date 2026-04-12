@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "bee@localhost",
+                "Name": "bee"
+            }
+        ],
+        "Category": "Education",
+        "Description": "A Japanese word-of-the-day widget with bundled and Anki deck vocabulary sources",
+        "Icon": "tools-check-spelling",
+        "Id": "io.github.bee.jpnwordaday",
+        "License": "MIT",
+        "Name": "Japanese Word a Day",
+        "Version": "0.2.0"
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell",
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
