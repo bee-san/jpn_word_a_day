@@ -1,5 +1,7 @@
 # Japanese Word a Day
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 A KDE Plasma 6 plasmoid that shows one Japanese word on a configurable schedule, either from a curated bundled list or from an Anki deck through AnkiConnect.
 
 This is the vocab widget setup used in [skerritt.blog/my-moe-desktop-rice-2026/](https://skerritt.blog/my-moe-desktop-rice-2026/).
